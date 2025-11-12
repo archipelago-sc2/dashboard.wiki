@@ -1,4 +1,4 @@
-After we submit our development branch (`sc2-next`) to upstream and Archipelago releases the following tasks need to be made:
+After we submit our development branch (`sc2-next`) to upstream and Archipelago releases, the following tasks need to be made:
 
 This guide assumes the following git remotes configured:  
 Generator:  
