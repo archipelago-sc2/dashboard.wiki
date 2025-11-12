@@ -50,3 +50,4 @@ git checkout sc2-next
 git merge master
 git push sc2
 ```
+In order to do that, you might need to temporarily disable the rules in: https://github.com/archipelago-sc2/Archipelago-SC2-data/settings/rules
