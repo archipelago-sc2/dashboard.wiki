@@ -1,12 +1,12 @@
 After we submit our development branch (`sc2-next`) to upstream and Archipelago releases the following tasks need to be made:
 
-This guide assumes the following git remotes configured:
-Generator:
-origin: leads to https://github.com/ArchipelagoMW/Archipelago
-sc2: leads to https://github.com/archipelago-sc2/Archipelago
+This guide assumes the following git remotes configured:  
+Generator:  
+origin: leads to https://github.com/ArchipelagoMW/Archipelago  
+sc2: leads to https://github.com/archipelago-sc2/Archipelago  
 
-Data:
-sc2: leads to https://github.com/archipelago-sc2/Archipelago-SC2-data
+Data:  
+sc2: leads to https://github.com/archipelago-sc2/Archipelago-SC2-data  
 
 1. Generator: Archive the old sc2-next branch
 As the upstream squashes commits in the PRs and `sc2-next` has a lot of them, we want to archive our history (for git blame usage)
