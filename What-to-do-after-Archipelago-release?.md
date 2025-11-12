@@ -18,6 +18,8 @@ Replace the AP_VERSION with the Archipelago version that was released.
 Archive can be used for git blame
 
 ## 2. Generator: Create a new `sc2-next` branch:  
+We want to generate a fresh `sc2-next` branch from upstream `main` branch.  
+This overwrites the `sc2-next` branch but we've archived it in the previous step in order to not lose any data nor metadata.  
 First disable the push rule in the administration:
 https://github.com/archipelago-sc2/Archipelago/settings/rules
 ```bash
