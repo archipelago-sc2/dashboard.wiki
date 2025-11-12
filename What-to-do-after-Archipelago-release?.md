@@ -14,8 +14,8 @@ As the upstream squashes commits in the PRs and `sc2-next` has a lot of them, we
 git checkout sc2-next
 git checkout -b sc2-next-AP_VERSION
 ```
-Replace the AP_VERSION with the Archipelago version that was released.
-Archive can be used for git blame
+Replace the AP_VERSION with the Archipelago version that was released.  
+This archive can be used for example for git blame (getting why was something done in a way)
 
 ## 2. Generator: Create a new `sc2-next` branch:  
 We want to generate a fresh `sc2-next` branch from upstream `main` branch.  
