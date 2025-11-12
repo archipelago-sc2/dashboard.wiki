@@ -32,8 +32,8 @@ git push sc2 --force
 Then re-enable the rule again
 
 ## 3. Data: Update CI/CD targets
-On branch `sc2-next` (before merging to `master`):
-Open file `.github/workflows/build.yml` and check the used API level for `master` branch.
+On branch `sc2-next` (before merging to `master`):  
+Open file `.github/workflows/build.yml` and check the used API level for `master` branch.  
 Do this before pushing the update to `master`, so the old API release for previous client won't get overwritten with a new stuff!
 
 ## 4. Data: Update the `master` branch for data:  
