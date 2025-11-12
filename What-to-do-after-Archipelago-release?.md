@@ -38,7 +38,7 @@ git checkout master
 git merge sc2-next
 git push sc2
 ```
-## 4. Data: Ensure that `sc2-next has everything from `master`:  
+## 4. Data: Ensure that `sc2-next` has everything from `master`:  
 ```bash
 git checkout sc2-next
 git merge master
