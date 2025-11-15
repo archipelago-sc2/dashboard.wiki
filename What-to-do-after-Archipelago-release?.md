@@ -51,3 +51,21 @@ git merge master
 git push sc2
 ```
 In order to do that, you might need to temporarily disable the rules in: https://github.com/archipelago-sc2/Archipelago-SC2-data/settings/rules
+
+## Other repositories
+### Item docs
+The item docs live in a different repository. Currently it lives in https://github.com/archipelago-sc2/content-docs, and used to live in https://github.com/MatthewMarinets/ap_sc2_icons. The page is [here](https://archipelago-sc2.github.io/content-docs/).
+
+The readme on the repository explains how to set up a workspace.json file. The scripts work by:
+* Parsing the Archipelago client repository to extract item, item group, and mission group information
+* Parsing the Archipelago mod repository to link items to unlock functions to upgrades, units, and abilities, and finally to icon filepaths
+* Checking a local directory containing .dds files extracted from the game files via cascview (or another casc extractor) to convert icon filepaths to actual icons
+* Using magick/convert to convert the icons from .dds format to .png
+* Using Python scripts to generate HTML pages containing all the icons and parsed information
+
+To update the live version of the page,
+* Ensure that the client and mod repos listed in workspace.json are checked out to the live version of the client/mod
+* Update the target paths in run_all.py to the live versions of the page. These should be the defaults, so just commenting out all the re-assignments to `paths.<member>` after it's created should work.
+* Run the scripts to generate new pages at the live locations
+* Uncomment the lines in run_all.py to point the targets back at the beta locations
+* Push to archipelago-sc2/content_docs. The pages should automatically after a few moments
